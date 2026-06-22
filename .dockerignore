@@ -1,0 +1,8 @@
+README.md
+spike-r2v.sh
+build.sh
+make-smoke.sh
+smoke.json
+__pycache__/
+*.pyc
+*.mp4

@@ -1,0 +1,3 @@
+# Worker-only deps (Bernini's own deps come from /opt/Bernini/requirements.txt).
+runpod>=1.6.0
+boto3>=1.34.0
